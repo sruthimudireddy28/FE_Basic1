@@ -1,0 +1,30 @@
+<style>
+table {
+    border-collapse: collapse;
+}
+
+table, td {
+    border: 1px solid black;
+}
+</style>
+
+<h1>Amenities Details</h1>
+<table border="1">
+    <tr>
+        <td>AmenityId</td>
+        <td>Name</td>
+        <td>Description</td>
+        <td>Icon</td>
+        <td>Category</td>
+    </tr>
+    @for(s of amenity;track s.amenityId)
+    {
+        <tr>
+            <td>{{s.amenityId}}</td>
+            <td>{{s.name}}</td>
+            <td>{{s.description}}</td>
+            <td>{{s.icon}}</td>
+            <td>{{s.category}}</td>
+        </tr>
+    }
+</table>

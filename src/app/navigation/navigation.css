@@ -1,0 +1,11 @@
+header{
+    background-color:aqua;
+    height: 15vh;
+    display: flex;
+    justify-content: space-around;
+}
+
+ul li{
+    display: inline;
+    padding: 12px;
+}
