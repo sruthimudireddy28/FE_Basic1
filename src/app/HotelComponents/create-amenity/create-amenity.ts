@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
-import { Amenities } from '../models/amenities';
-import { PostAmenity } from '../models/post-amenity';
+import { Amenities } from '../../models/amenities';
+import { PostAmenity } from '../../models/post-amenity';
 import { FormsModule } from '@angular/forms';
 
 export interface ApiResponse {

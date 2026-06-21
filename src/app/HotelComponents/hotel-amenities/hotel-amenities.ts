@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { Amenities } from '../models/amenities';
+import { Amenities } from '../../models/amenities';
 import { HttpClient } from '@angular/common/http';
 
 export interface ApiResponse {

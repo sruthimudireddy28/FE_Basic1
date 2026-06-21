@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { PosttHotel } from '../models/post-hotel';
+import { PosttHotel } from '../../models/post-hotel';
 import { HttpClient } from '@angular/common/http';
 import { FormsModule } from '@angular/forms';
 

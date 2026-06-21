@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { FormsModule } from '@angular/forms';
-import { PutHotel } from '../models/put-hotel';
+import { PutHotel } from '../../models/put-hotel';
 
 @Component({
   selector: 'app-update-hotel',

@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { SearchHotel } from '../models/search-hotel';
+import { SearchHotel } from '../../models/search-hotel';
 import { HttpClient } from '@angular/common/http';
 import { FormsModule } from '@angular/forms';
 

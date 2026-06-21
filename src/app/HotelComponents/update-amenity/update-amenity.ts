@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { FormsModule } from '@angular/forms';
-import { PostAmenity } from '../models/post-amenity';
+import { PostAmenity } from '../../models/post-amenity';
 
 @Component({
   selector: 'app-update-amenity',

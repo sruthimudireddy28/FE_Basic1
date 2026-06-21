@@ -1,6 +1,6 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { Hotels } from './hotels/hotels';
+import { Hotels } from './HotelComponents/hotels/hotels';
 import { Navigation } from './navigation/navigation';
 
 @Component({
