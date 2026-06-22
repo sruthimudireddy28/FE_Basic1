@@ -1,0 +1,57 @@
+<div class="rooms-container">
+  @if (hotel) {
+    <div class="hotel-summary">
+      <h2>{{hotel.name}}</h2>
+      @if (hotel.imageUrl) {
+        <img [src]="hotel.imageUrl" alt="{{hotel.name}}" class="hotel-summary-image">
+      }
+      <p class="location">{{hotel.city}}, {{hotel.state}}, {{hotel.country}}</p>
+      <p class="description">{{hotel.description}}</p>
+    </div>
+  } @else {
+    <h1>Rooms for Hotel ID: {{hotelId}}</h1>
+  }
+  
+  @if (rooms && rooms.length > 0) {
+    <div class="rooms-grid">
+      @for (r of rooms; track r.roomId) {
+        <div class="room-card">
+          @if (r.imageUrl) {
+            <img [src]="r.imageUrl" alt="Room {{r.roomNumber}}" class="room-image">
+          } @else {
+            <div class="room-image-placeholder">No Room Image</div>
+          }
+          
+          <div class="room-info">
+            <h3>Room {{r.roomNumber}} ({{r.roomType}})</h3>
+            <p class="description">{{r.description}}</p>
+            <div class="specs">
+              <span>Beds: {{r.bedCount}} ({{r.bedType}})</span> | 
+              <span>Max Occupancy: {{r.maxOccupancy}}</span> | 
+              <span>Size: {{r.roomSize}} sqft</span>
+            </div>
+            <p class="price">Price: ₹{{r.pricePerNight}} / night</p>
+            
+            <div class="room-amenities">
+              @if (r.amenities && r.amenities.length > 0) {
+                @for (a of r.amenities; track a.amenityId) {
+                  <span class="amenity-badge">{{a.name}}</span>
+                }
+              }
+            </div>
+
+            <div class="card-actions">
+              @if (r.isAvailable) {
+                <a [routerLink]="['/create-booking', hotelId, r.roomId]" class="card-btn book-btn">Book Room</a>
+              } @else {
+                <span class="card-btn unavailable-btn">Not Available</span>
+              }
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+  } @else {
+    <p class="no-rooms-msg">No Rooms Available</p>
+  }
+</div>
